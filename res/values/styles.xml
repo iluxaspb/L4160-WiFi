@@ -1,0 +1,14 @@
+<resources>
+    <string name="dedication_intro">Данное приложение было разработано специально для</string>
+    <string name="dedication_name">Владимира П.</string>
+    <string name="dedication_date">Декабрь 2026 года.</string>
+    <style name="Panel" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#F4F7FA</item>
+        <item name="android:colorAccent">#035EAC</item>
+        <item name="android:colorPrimary">#132F46</item>
+        <item name="android:statusBarColor">#F4F7FA</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#132F46</item>
+    </style>
+</resources>
